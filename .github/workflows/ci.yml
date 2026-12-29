@@ -1,0 +1,45 @@
+name: Verify Reproducibility Suites
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  key-evidence-states:
+    name: Clean-room verifiers (Node 24 + Go 1.23)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Set up Go 1.23
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+          cache: false
+
+      - name: Verify fixture SHA256SUMS
+        working-directory: 02-key-evidence-states
+        run: sha256sum -c SHA256SUMS
+
+      - name: Run clean-room Node.js verifier and tests
+        working-directory: 02-key-evidence-states
+        run: |
+          node typescript/verify.mjs .
+          node --test typescript/verify.test.mjs
+
+      - name: Run clean-room Go verifier and race-enabled tests
+        working-directory: 02-key-evidence-states/go
+        run: |
+          go vet ./...
+          go test -v -race ./...
+          go run ./cmd/kes-verify ..

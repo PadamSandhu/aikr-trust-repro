@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-12-29T16:46:27.898Z",
+  "packageCommit": "29c8ce870152cbc28a5161f6b16e4f36257e1580",
+  "sutCommit": "f4ced09aaad2c10fc371fc8e7a0cde642984790f",
+  "runnerNodeVersion": "v24.24.0",
+  "profilesVersion": "3.0.0",
+  "sourceManifestFilesChecked": 14,
+  "sourceManifestExactMatchOriginal": true,
+  "sourceManifestExactMatchNov13Rerun": true,
+  "suitesExactMatch": true,
+  "scenariosExactMatch": true,
+  "controlsExactMatch": true,
+  "summary": {
+    "upstreamPassed": 40,
+    "scenariosPassed": 22,
+    "scenarioCount": 22,
+    "failures": 0
+  },
+  "suiteBreakdown": [
+    {
+      "name": "action boundary",
+      "exit": 0,
+      "pass": 3,
+      "fail": 0,
+      "skipped": 0
+    },
+    {
+      "name": "Hermes hook subprocess (no Hermes runtime)",
+      "exit": 0,
+      "pass": 3,
+      "fail": 0,
+      "skipped": 0
+    },
+    {
+      "name": "synthetic policy",
+      "exit": 0,
+      "pass": 12,
+      "fail": 0,
+      "skipped": 0
+    },
+    {
+      "name": "experimental Ed25519 mandate",
+      "exit": 0,
+      "pass": 12,
+      "fail": 0,
+      "skipped": 0
+    },
+    {
+      "name": "experimental signed requests and replay",
+      "exit": 0,
+      "pass": 10,
+      "fail": 0,
+      "skipped": 0
+    }
+  ],
+  "inputEvidenceDigests": {
+    "evidence/original-2026-11-12/assessment.json": "37b953716dfbeea3727c5a6e1c7488c8ecff7184f8a01cf54e439338c8e3fe86",
+    "evidence/rerun-2026-11-13/assessment.json": "d0cd64c8e8d4bd70651b9206ccdf7ed5788766bc70aedb03978f8dcfd1c1bc2c",
+    "run.mjs": "49a6e615c9172d9d272d650af82233ef9895f2a24a559f23d389398b5b05f358",
+    "setup.sh": "b71f38ee70380a9e349fd9113e500eca5c699a19e2b921ff4e6cd9d0ce832954",
+    "SHA256SUMS": "d1b725717c307f7a467e4c6fae2cf45087d5cecdf1309a8806fdc9c68b9b67a4"
+  },
+  "freshResultDigests": {
+    "assessment.json": "59a26c1fbf6c3e42c5129a8170b5d8accc0c18036ff02a0c8acb754cbec4405a",
+    "atp-hook.test.mjs.tap": "4d4edf7954ef16f0cc4dcfec21c0b99a1aa7a1728eae3aebc1d3c319db731dbe",
+    "demo.test.mjs.tap": "67963778bd28805865a0bd3b7132babc3b792a33efd8c67228ed6caa280f4dae",
+    "fixture-policy.test.mjs.tap": "5601b78461306472c9a6e6e3914c0421c33b3679facca4185e3cf524a7c5b362",
+    "signed-mandate.test.mjs.tap": "bb695417822c14bb30b45c3e12a696b1504fd3eb55cb093aa78988cecc6092b9",
+    "two-agent.test.mjs.tap": "0496b415d413d691092b8101a4890ec6bb788c811fcb84122e4abcdc55bdef4c"
+  }
+}
